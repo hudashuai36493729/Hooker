@@ -57,6 +57,9 @@
   function renderBottomBar() {
     var bb = $("#bottomBar");
     clear(bb);
+    var brand = el("div", "nav-brand");
+    brand.innerHTML = '<img src="assets/Hooker logo.svg" alt="' + esc(CONFIG.name) + '"><span>' + esc(CONFIG.name) + '</span>';
+    bb.appendChild(brand);
     (CONFIG.bottomMenus || []).forEach(function (m) {
       var tab = el("div", "tab" + (state.tab === m.type ? " active" : ""));
       tab.innerHTML = icon(m.icon) + "<span>" + esc(m.title) + "</span>";
