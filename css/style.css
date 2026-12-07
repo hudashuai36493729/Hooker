@@ -128,11 +128,21 @@ body:has(#view-detail.active) .bottom-bar { display: none; }
   box-shadow: none;
   overflow-y: auto;
 }
-/* 品牌：顶部渐变大字 */
-.bottom-bar::before {
-  content: "Hooker";
-  display: block;
+/* 品牌：顶部 logo + 渐变大字 */
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   padding: 0 12px 28px;
+  flex: 0 0 auto;
+}
+.nav-brand img {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  flex: 0 0 auto;
+}
+.nav-brand span {
   font-size: 27px;
   font-weight: 800;
   letter-spacing: -.9px;
@@ -140,8 +150,6 @@ body:has(#view-detail.active) .bottom-bar { display: none; }
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  border-right: none;
-  margin-right: 0;
   line-height: 1.2;
 }
 .bottom-bar .tab {
