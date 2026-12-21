@@ -4,6 +4,17 @@
 >
 > 📖 完整项目介绍见 **[docs/项目介绍.md](docs/项目介绍.md)**（功能、架构、真机部署、能力边界）。
 
+🖥️ **在线演示**：[https://hudashuai36493729.github.io/Hooker/](https://hudashuai36493729.github.io/Hooker/)（网页管理端展示版）
+
+## 🖼️ 界面预览
+
+<div align="center">
+  <img src="docs/screenshots/01-home.jpg" width="48%" alt="首页（四平台任务）" />
+  <img src="docs/screenshots/02-scripts.jpg" width="48%" alt="话术库" />
+  <img src="docs/screenshots/03-collect.jpg" width="48%" alt="采集列表" />
+  <img src="docs/screenshots/04-settings.jpg" width="48%" alt="设置" />
+</div>
+
 ## 这是什么
 
 Hooker 照着 [DeekeScript/ad-deeke](https://github.com/DeekeScript/ad-deeke) 的功能与配置结构**原创重写**（原仓库 license 为 null，不复制其代码），实现：
