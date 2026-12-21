@@ -6,6 +6,8 @@
 
 🖥️ **在线演示**：[https://hudashuai36493729.github.io/Hooker/](https://hudashuai36493729.github.io/Hooker/)（网页管理端展示版）
 
+📦 **下载**：[GitHub Release 下载](https://github.com/hudashuai36493729/Hooker/releases/latest)
+
 ## 🖼️ 界面预览
 
 <div align="center">
