@@ -23,11 +23,14 @@ Hooker 照着 [DeekeScript/ad-deeke](https://github.com/DeekeScript/ad-deeke) �
 - **后端服务**：零依赖 Node.js，负责激活码、任务下发、统计落库、AI 话术、支付订单。
 - **手机端**：AutoX.js 自动化脚本，真机执行「搜索账号 → 进主页 → 遍历作品 → 看评论 → 点赞/评论/关注/私信 → 采集回传」。
 
-## 快速开始
+## 本地运行
+
+> 💡 只想看看界面、不想装环境？直接点顶部的 **[在线演示](https://hudashuai36493729.github.io/Hooker/)**（GitHub Pages 静态展示版，打开即看）。
+> 以下步骤是**在本地运行完整版**（需要 Node.js，含后端服务与手机端脚本），`localhost` 只对运行它的本机有效，别人打不开。
 
 ```bash
 node server.js
-# 浏览器打开 http://localhost:8080/
+# 启动后在本地浏览器打开 http://localhost:8080/
 ```
 
 首次启动自动生成 5 个演示激活码并打印在终端。无手机时可跑模拟器：
